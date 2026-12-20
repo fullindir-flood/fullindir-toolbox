@@ -1,6 +1,6 @@
 # 🛠️ Fullindir ToolBox Pro
 
-![Version](https://img.shields.io/badge/S%C3%BCr%C3%BCm-v1.0.4.0%20Pro-0072C6?style=for-the-badge)
+![Version](https://img.shields.io/badge/S%C3%BCr%C3%BCm-v1.0.5.0%20Pro-0072C6?style=for-the-badge)
 ![Platform](https://img.shields.io/badge/Platform-Windows%207%20%2F%208%20%2F%2010%20%2F%2011-0078D6?style=for-the-badge&logo=windows)
 ![Framework](https://img.shields.io/badge/.NET%20Framework-4.8-512BD4?style=for-the-badge&logo=dotnet)
 ![Architecture](https://img.shields.io/badge/Yap%C4%B1-Tek%20Dosya%20(Portable)-10B981?style=for-the-badge)
